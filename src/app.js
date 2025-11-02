@@ -1,3 +1,15 @@
+
+const cors = require('cors');
+
+const corsOptions = {
+
+  origin: 'https://dziekanat.vercel.app', 
+  optionsSuccessStatus: 200
+};
+
+app.use(cors(corsOptions));
+
+// ... остальной код вашего app.js
 const express = require('express');
 const cookieParser = require('cookie-parser');
 const cors = require('cors');
